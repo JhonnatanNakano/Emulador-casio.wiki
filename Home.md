@@ -53,8 +53,6 @@ Segue abaixo um modelo de uma calculadora científica.
 
         RN2. O sistema deve fornecer precisão de no mínimo cinco casas decimais. **(sugiro mudar para que o usuário escolha a precisão, ou então adotarmos a mesma que calculadoras científicas de verdade adotam)**
 
-        RN3. O sistema deve ser capaz de realizar contas com números decimais flutuantes grandes e sem perda de precisão.
-
 * Eficiência
 
         RN3. O sistema deve chegar o mais próxima da eficiência de uma calculadora real.
@@ -65,10 +63,16 @@ Segue abaixo um modelo de uma calculadora científica.
 
 ### Arquitetura do Sistema
 
-
+?????????????????????????????????????????? acho que isso não sai dessa vez  **apagar antes de enviar**
 
 ### Especificação de requisitos do sistema
+
+        RN1. O sistema deve ser capaz de realizar contas com números decimais flutuantes grandes e sem perda de precisão.
+
 ### Modelos do sistema
+
+?????????????????????????????????????????? isso também não **apagar antes de enviar**
+
 ### Evolução do sistema
 ### Apêndices
 ### Índice
