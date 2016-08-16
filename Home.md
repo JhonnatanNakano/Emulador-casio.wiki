@@ -23,6 +23,10 @@ Segue abaixo um modelo de uma calculadora científica.
 * Software:
 * Emulador:
 * Display:
+* Função:
+* Regras léxicas:
+* Regras sintáticas:
+* Números com ponto flutuante
 * Estudante de Engenharia: pessoas que aderiram ao estilo de vida de tomar 2L de café por dia, e varar madrugadas estudando para provas e fazendo trabalhos.
 
 ### Definição de requisitos de usuário
@@ -33,7 +37,7 @@ Segue abaixo um modelo de uma calculadora científica.
 
     RF2. O sistema deve possuir todos os botões clicáveis funcionando.
 
-    RF3. O sistema deve ser capaz de reconhecer comandos que envolvem ~~mais de um comando~~ combinações de botões (Ex: o botão shift fará com que alguns botões levem a outros métodos quando clicados).
+    RF3. O sistema deve ser capaz de reconhecer comandos que envolvem combinações de botões (Ex: o botão shift fará com que alguns botões levem a outros métodos quando clicados).
 
     RF4. O sistema deve ser capaz de lançar uma mensagem de erro caso algum comando (ou combinação) não tenha sido implementado.
 
@@ -50,7 +54,7 @@ Segue abaixo um modelo de uma calculadora científica.
 
         RN1. O sistema deve ser capaz de ser reiniciado em caso de falha.
 
-        RN2. O sistema deve fornecer precisão de no mínimo cinco casas decimais. **(sugiro mudar para que o usuário escolha a precisão, ou então adotarmos a mesma que calculadoras científicas de verdade adotam)**
+        RN2. O sistema deve estar o mais próximo da eficiência de uma calculadora científica comum.
 
 * Eficiência
 
@@ -62,7 +66,7 @@ Segue abaixo um modelo de uma calculadora científica.
 
 ### Arquitetura do Sistema
 
-
+(em construção)
 
 ### Especificação de requisitos do sistema
 
@@ -70,7 +74,7 @@ Segue abaixo um modelo de uma calculadora científica.
 
 ### Modelos do sistema
 
-
+(em construção)
 
 ### Evolução do sistema
 
@@ -78,4 +82,9 @@ Um sistema de emulação de calculadora científica é pouco suscetível a alter
 As áreas que podem evoluir e tendem a sofrer alterações são relacionadas à interface gráfica e o sistema de ajuda e ensino ao usuário, que devem ser aprimoradas de acordo com feedback de usuários.
 
 ### Apêndices
+
+(em construção)
+
 ### Índice
+
+(em construção)
