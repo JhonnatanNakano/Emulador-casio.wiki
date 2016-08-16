@@ -74,5 +74,11 @@ Segue abaixo um modelo de uma calculadora científica.
 ?????????????????????????????????????????? isso também não **apagar antes de enviar**
 
 ### Evolução do sistema
+
+Um sistema de emulação de calculadora científica é pouco suscetível a alterações. As funcionalidades principais (as funções da calculadora física) são bem definidas e não sofrerão alterações.
+As áreas que podem evoluir e tendem a sofrer alterações são relacionadas à interface gráfica e o sistema de ajuda e ensino ao usuário, que devem ser aprimoradas de acordo com feedback de usuários.
+
+**não tenho certeza se é esse tipo de coisa que precisamos colocar aqui. Apagar depois **
+
 ### Apêndices
 ### Índice
