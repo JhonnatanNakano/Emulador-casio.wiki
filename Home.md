@@ -7,11 +7,12 @@ Versão atual 0.1 - versão no qual será feita a documentação dos requisitos
 
 ### Introdução
 
-(Aparentemente o software tem que resolver algum problema do mundo real, então escrevi isto) No mundo acadêmico, é comum os casos de estudantes de engenharia emprestarem suas calculadoras para amigos fazerem provas ou para estudarem. É muito comum também, que neste período, que envolve o momento que emprestou até o momento que a pessoa devolveu, seja longo. Durante esse tempo, o estudante que emprestou a calculadora pode vir a precisar dela para estudar, e por esse motivo resolvemos desenvolver um emulador de uma calculadora científica, para que o estudante não faça o papel de chato cobrando a devolução da calculadora.
+(Aparentemente o software tem que resolver algum problema do mundo real, então escrevi isto) No mundo acadêmico, é comum os casos em que estudantes de engenharia emprestam suas calculadoras para colegas fazerem provas ou para estudarem. Infelizmente, é igualmente comum que este período, que envolve o momento que emprestou até o momento que a pessoa devolveu, seja longo. ~~Durante esse tempo, o estudante que emprestou a calculadora pode vir a precisar dela para estudar, e por esse motivo resolvemos desenvolver um emulador de uma calculadora científica, para que o estudante não faça o papel de chato cobrando a devolução da calculadora.~~
+Durante este período, o estudante que cedeu a calculadora pode vir a ficar solitário, sem a companhia de sua querida calculadora. Além disso, é surpreendente o número de alunos que não sabem utilizar nem metade das funções da calculadora, já que este tipo de coisa não é ensinada na universidade. Para evitar o incômodo de solicitar a devolução da calculadora e o constrangimento de não saber utiliza-la, decidimos criar um emulador de calculadora científica com instruções de utilização.
 
-O software consiste, basicamente, do desenvolvimento de um emulador que esteja o mais próximo de uma calculadora científica real, consistindo de uma imagem de uma calculadora científica, onde será possivel clicar em todos os botões existentes na imagem da calculadora. O emulador deve ser capaz de reconhecer qual botão foi selecionado e invocar um  método correspondente à ele. O emulador possuirá também o display de uma calculadora que se comportará igual ao de uma calculadora real, exibindo resultados, equações, operações, etc.
+O software consiste, basicamente, do desenvolvimento de um emulador que esteja o mais próximo de uma calculadora científica real, consistindo de uma imagem de uma calculadora científica, onde será possível clicar em todos os botões existentes na imagem da calculadora. O emulador deve ser capaz de reconhecer qual botão foi selecionado e invocar um  método correspondente à ele. O emulador possuirá também o display de uma calculadora que se comportará igual ao de uma calculadora real, exibindo resultados, equações, operações, etc.
 
-Um diferencial para deste software, é que além da calculadora, será desevolvido um dicionário que dirá a definição das operações realizadas por determinado botão da calculadora. Assim como, formas de como usar determinada função contida no botão.
+~~Um diferencial~~ O grande deste software é que, além da calculadora, será desenvolvido um dicionário que dirá a definição das operações realizadas por determinado botão da calculadora e formas de como usar determinada função contida no botão. Em outras palavras, além de simular uma calculadora científica, ele ensina a utiliza-la.
 
 Segue abaixo um modelo de uma calculadora científica.
 
@@ -22,24 +23,26 @@ Segue abaixo um modelo de uma calculadora científica.
 * Software:
 * Emulador:
 * Display:
-
 * Estudante de Engenharia: pessoas que aderiram ao estilo de vida de tomar 2L de café por dia, e varar madrugadas estudando para provas e fazendo trabalhos.
 
 ### Definição de requisitos de usuário
 
 **Requisitos Funcionais**
 
+    RFx. O sistema deve ser capaz de executar as operações de uma calculadora científica comum.
+
     RF1. O sistema deve possuir todos os botões clicáveis funcionando.
 
-    RF2. O sistema deve ser capaz de reconhecer comandos que envolvem mais de um comando (Ex: o botão shift fará com que alguns botões levem a outros métodos quando clicados).
+    RF2. O sistema deve ser capaz de reconhecer comandos que envolvem ~~mais de um comando~~ combinações de botões (Ex: o botão shift fará com que alguns botões levem a outros métodos quando clicados).
 
     RF3. O sistema deve ser capaz de lançar uma mensagem de erro caso algum comando (ou combinação) não tenha sido implementado.
 
-    RF4. O sistema deve verificar se as operações pedidas está de acordo com as regras sintáticas da calculadora (Ex: você não pode pedir para calcular o valor de algum número divido por zero).
+    RF4. O sistema deve verificar se as operações pedidas estão de acordo com as regras léxicas e sintáticas da calculadora (Ex: você não pode pedir para calcular o valor de algum número divido por zero).
 
     RF5. O sistema deve lançar mensagem de erro caso a operação pedida não se encaixe nas regras sintáticas da calculadora.
 
-    RF6. O sistema deve possuir um botão a mais onde será possível ver a definição das operações que determinado botão faz.
+    ~~RF6. O sistema deve possuir um botão a mais onde será possível ver a definição das operações que determinado botão faz.~~
+    RF6. O sistema deve ser capaz de mostrar ao usuário a definição das operações relacionadas à cada botão, instruções de como utiliza-lo e exemplo de uso.
 
 
 **Requisitos não funcionais**
@@ -48,7 +51,9 @@ Segue abaixo um modelo de uma calculadora científica.
 
         RN1. O sistema deve ser capaz de ser reiniciado em caso de falha.
 
-        RN2. O sistema deve fornecer precisão de no mínimo cinco casas decimais.
+        RN2. O sistema deve fornecer precisão de no mínimo cinco casas decimais. **(sugiro mudar para que o usuário escolha a precisão, ou então adotarmos a mesma que calculadoras científicas de verdade adotam)**
+
+        RN3. O sistema deve ser capaz de realizar contas com números decimais flutuantes grandes e sem perda de precisão.
 
 * Eficiência
 
@@ -56,7 +61,7 @@ Segue abaixo um modelo de uma calculadora científica.
 
 * Portabilidade
 
-        RN4. O sistema deve ser executado em computadores com sistema operacional Windows 8 ou 10.
+        RN4. O sistema deve ser capaz de ser executado em computadores com sistema operacional Windows 8.* ou 10. **Windows 7 ou mais recente plz?**
 
 ### Arquitetura do Sistema
 
