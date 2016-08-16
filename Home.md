@@ -65,7 +65,7 @@ Segue abaixo um modelo de uma calculadora científica.
 
 * Portabilidade
 
-        RN3. O sistema deve ser capaz de ser executado em computadores com sistema operacional Windows 7 ou mais recente.
+        RN4. O sistema deve ser capaz de ser executado em computadores com sistema operacional Windows 7 ou mais recente.
 
 ### Arquitetura do Sistema
 
