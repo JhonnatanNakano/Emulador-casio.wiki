@@ -7,7 +7,7 @@ Versão atual 0.1 - versão no qual será feita a documentação dos requisitos
 
 ### Introdução
 
-(Aparentemente o software tem que resolver algum problema do mundo real, então escrevi isto) No mundo acadêmico, é comum os casos em que estudantes de engenharia emprestam suas calculadoras para colegas fazerem provas ou para estudarem. Infelizmente, é igualmente comum que este período, que envolve o momento que emprestou até o momento que a pessoa devolveu, seja longo.
+No mundo acadêmico, é comum os casos em que estudantes de engenharia emprestam suas calculadoras para colegas fazerem provas ou para estudarem. Infelizmente, é igualmente comum que este período, que envolve o momento que emprestou até o momento que a pessoa devolveu, seja longo.
 Durante este período, o estudante que cedeu a calculadora pode vir a ficar solitário, sem a companhia de sua querida calculadora. Além disso, é surpreendente o número de alunos que não sabem utilizar nem metade das funções da calculadora, já que este tipo de coisa não é ensinada na universidade. Para evitar o incômodo de solicitar a devolução da calculadora e o constrangimento de não saber utiliza-la, decidimos criar um emulador de calculadora científica com instruções de utilização.
 
 O software consiste, basicamente, do desenvolvimento de um emulador que esteja o mais próximo de uma calculadora científica real, consistindo de uma imagem de uma calculadora científica, onde será possível clicar em todos os botões existentes na imagem da calculadora. O emulador deve ser capaz de reconhecer qual botão foi selecionado e invocar um  método correspondente à ele. O emulador possuirá também o display de uma calculadora que se comportará igual ao de uma calculadora real, exibindo resultados, equações, operações, etc.
@@ -26,7 +26,8 @@ Segue abaixo um modelo de uma calculadora científica.
 * Função:
 * Regras léxicas:
 * Regras sintáticas:
-* Números com ponto flutuante
+* Números com ponto flutuante:
+* Área de transferência:
 * Estudante de Engenharia: pessoas que aderiram ao estilo de vida de tomar 2L de café por dia, e varar madrugadas estudando para provas e fazendo trabalhos.
 
 ### Definição de requisitos de usuário
@@ -47,6 +48,8 @@ Segue abaixo um modelo de uma calculadora científica.
 
     RF7. O sistema deve ser capaz de mostrar ao usuário a definição das operações relacionadas à cada botão, instruções de como utiliza-lo e exemplo de uso.
 
+    RF8. O sistema possuirá um botão que copia o resultado para a área de transferência.
+
 
 **Requisitos não funcionais**
 
@@ -54,15 +57,15 @@ Segue abaixo um modelo de uma calculadora científica.
 
         RN1. O sistema deve ser capaz de ser reiniciado em caso de falha.
 
-        RN2. O sistema deve estar o mais próximo da eficiência de uma calculadora científica comum.
-
 * Eficiência
 
-        RN3. O sistema deve chegar o mais próxima da eficiência de uma calculadora real.
+        RN2. O sistema deve chegar o mais próximo da eficiência de uma calculadora científica comum.
+
+        RN3. O sistema deve computar o resultado de todas as operações em até 500ms.
 
 * Portabilidade
 
-        RN4. O sistema deve ser capaz de ser executado em computadores com sistema operacional Windows 7 ou mais recente.
+        RN3. O sistema deve ser capaz de ser executado em computadores com sistema operacional Windows 7 ou mais recente.
 
 ### Arquitetura do Sistema
 
@@ -70,7 +73,19 @@ Segue abaixo um modelo de uma calculadora científica.
 
 ### Especificação de requisitos do sistema
 
-        RN1. O sistema deve ser capaz de realizar contas com números decimais flutuantes grandes e sem perda de precisão.
+**Requisitos Funcionais**
+
+        RF1. O sistema deve gerar um arquivo de log ao ocorrer erros com as informações do estado em que o software estava.
+
+        RF2. O sistema será desenvolvido na linguagem de programação C#.
+
+        RF3. O sistema será utilzada a IDE do Visual Studio 2015.
+
+        RF4. O sistema deve ser capaz de realizar contas com números decimais grandes e sem perda de precisão.
+
+**Requisitos não funcionais**
+
+        RN1. O sistema utilizará como métrica para avaliação da eficência o tempo decorrido entre o ínicio da execução de uma função até o fim desta.
 
 ### Modelos do sistema
 
