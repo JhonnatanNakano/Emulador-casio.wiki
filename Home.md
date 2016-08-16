@@ -20,14 +20,14 @@ Segue abaixo um modelo de uma calculadora científica.
 
 ### Glossário
 
-* Software:
-* Emulador:
-* Display:
-* Função:
-* Regras léxicas:
-* Regras sintáticas:
-* Números com ponto flutuante:
-* Área de transferência:
+* Software: programas que comandam o funcionamento de um computador. Existe uma definição bem simples de software, em que o computador é dividido em software e hardware. Basicamente, hardware você pode quebrar e software você só consegue xingar.
+* Emulador: um emulador expõe as funções de um sistema para reproduzir seu comportamento, permitindo que um software criado para uma plataforma funcione em outra. (O software da calculadora científica foi criado para funcionar somente na calculadora científica, não necessariamente em um computador de propósito geral).
+* Display: dispositivos para apresentação de informações de modo visual (painel eletrônico).
+* Função: a relação entre dois ou mais conjuntos.
+* Regras léxicas: regras sobre a entrada de caracteres e seu alfabeto.
+* Regras sintáticas: regras sobre a estrutura gramatical da entrada.
+* Números com ponto flutuante: formato de representação de números reais usada em computadores.
+* Área de transferência: recurso fornecido pelo sistema operacional para o armazenamento temporário e transferência de pequenas quantidades de dados.
 * Estudante de Engenharia: pessoas que aderiram ao estilo de vida de tomar 2L de café por dia, e varar madrugadas estudando para provas e fazendo trabalhos.
 
 ### Definição de requisitos de usuário
@@ -79,13 +79,13 @@ Segue abaixo um modelo de uma calculadora científica.
 
         RF2. O sistema será desenvolvido na linguagem de programação C#.
 
-        RF3. O sistema será utilzada a IDE do Visual Studio 2015.
+        RF3. O sistema será utilizada a IDE do Visual Studio 2015.
 
         RF4. O sistema deve ser capaz de realizar contas com números decimais grandes e sem perda de precisão.
 
 **Requisitos não funcionais**
 
-        RN1. O sistema utilizará como métrica para avaliação da eficência o tempo decorrido entre o ínicio da execução de uma função até o fim desta.
+        RN1. O sistema utilizará como métrica para avaliação da eficiência o tempo decorrido entre o início da execução de um método até o fim deste.
 
 ### Modelos do sistema
 
