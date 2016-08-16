@@ -12,7 +12,7 @@ Durante este período, o estudante que cedeu a calculadora pode vir a ficar soli
 
 O software consiste, basicamente, do desenvolvimento de um emulador que esteja o mais próximo de uma calculadora científica real, consistindo de uma imagem de uma calculadora científica, onde será possível clicar em todos os botões existentes na imagem da calculadora. O emulador deve ser capaz de reconhecer qual botão foi selecionado e invocar um  método correspondente à ele. O emulador possuirá também o display de uma calculadora que se comportará igual ao de uma calculadora real, exibindo resultados, equações, operações, etc.
 
-~~Um diferencial~~ O grande deste software é que, além da calculadora, será desenvolvido um dicionário que dirá a definição das operações realizadas por determinado botão da calculadora e formas de como usar determinada função contida no botão. Em outras palavras, além de simular uma calculadora científica, ele ensina a utiliza-la.
+~~Um diferencial~~ O grande diferencial deste software é que, além da calculadora, será desenvolvido um dicionário que dirá a definição das operações realizadas por determinado botão da calculadora e formas de como usar determinada função contida no botão. Em outras palavras, além de simular uma calculadora científica, ele ensina a utiliza-la.
 
 Segue abaixo um modelo de uma calculadora científica.
 
