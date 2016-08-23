@@ -34,38 +34,52 @@ Segue abaixo um modelo de uma calculadora científica.
 
 **Requisitos Funcionais**
 
-    RF1. O sistema deve ser capaz de executar as operações de uma calculadora científica comum.
+RF1. O sistema deve ser capaz de executar as operações de uma calculadora científica comum no modo de cálculos básicos. São eles:
+* Cáculos aritméticos
+* Operações com frações (cálculos fracionários, conversão decimal/fração, conversão de fração mista/fração imprópria).
+* Cálculos de porcentagem.
+* Cálculos com graus, minutos e segundos.
+* FIX, SCI, RND (deve suportar a notação com números de casas decimais, dígitos significativos e exibição exponencial).
+* Cálculos com memória.
+* Cálculos com funções científicas:
+  * Funções trigonométricas/trigonométricas inversas.
+  * Funções hiperbólicas/hiperbólicas inversas. 
+  * Logaritmos decimais e naturais/antilogaritmos.
+  * Raízes quadradas, raízes cúbicas, raízes, quadrados, cubos, recíprocas, fatorais, números aleatórios, pi(π) e permutação/combinação
+  * Conversão da unidade angular.
+  * Conversão de coordenadas (Polar e retangular).
+  * Cálculos com notação de engenharia.
 
-    RF2. O sistema deve possuir todos os botões clicáveis funcionando.
+RF2. O sistema deve possuir todos os botões clicáveis funcionando.
 
-    RF3. O sistema deve ser capaz de reconhecer comandos que envolvem combinações de botões (Ex: o botão shift fará com que alguns botões levem a outros métodos quando clicados).
+RF3. O sistema deve ser capaz de reconhecer comandos que envolvem combinações de botões (Ex: o botão shift fará com que alguns botões levem a outros métodos quando clicados).
 
-    RF4. O sistema deve ser capaz de lançar uma mensagem de erro caso algum comando (ou combinação) não tenha sido implementado.
+RF4. O sistema deve ser capaz de lançar uma mensagem de erro caso algum comando (ou combinação) não tenha sido implementado.
 
-    RF5. O sistema deve verificar se as operações pedidas estão de acordo com as regras léxicas e sintáticas da calculadora (Ex: você não pode pedir para calcular o valor de algum número divido por zero).
+RF5. O sistema deve verificar se as operações pedidas estão de acordo com as regras léxicas e sintáticas da calculadora (Ex: você não pode pedir para calcular o valor de algum número divido por zero).
 
-    RF6. O sistema deve lançar mensagem de erro caso a operação pedida não se encaixe nas regras sintáticas da calculadora.
+RF6. O sistema deve lançar mensagem de erro caso a operação pedida não se encaixe nas regras sintáticas da calculadora.
 
-    RF7. O sistema deve ser capaz de mostrar ao usuário a definição das operações relacionadas à cada botão, instruções de como utiliza-lo e exemplo de uso.
+RF7. O sistema deve ser capaz de mostrar ao usuário a definição das operações relacionadas à cada botão, instruções de como utiliza-lo e exemplo de uso.
 
-    RF8. O sistema possuirá um botão que copia o resultado para a área de transferência.
+RF8. O sistema possuirá um botão que copia o resultado para a área de transferência.
 
 
 **Requisitos não funcionais**
 
 * Confiabilidade
 
-        RN1. O sistema deve ser capaz de ser reiniciado em caso de falha.
+  RN1. O sistema deve ser capaz de ser reiniciado em caso de falha.
 
 * Eficiência
 
-        RN2. O sistema deve chegar o mais próximo da eficiência de uma calculadora científica comum.
+  RN2. O sistema deve chegar o mais próximo da eficiência de uma calculadora científica comum.
 
-        RN3. O sistema deve computar o resultado de todas as operações em até 500ms.
+  RN3. O sistema deve computar o resultado de todas as operações em até 500ms.
 
 * Portabilidade
 
-        RN4. O sistema deve ser capaz de ser executado em computadores com sistema operacional Windows 7 ou mais recente.
+  RN4. O sistema deve ser capaz de ser executado em computadores com sistema operacional Windows 7 ou mais recente.
 
 ### Arquitetura do Sistema
 
@@ -75,17 +89,17 @@ Segue abaixo um modelo de uma calculadora científica.
 
 **Requisitos Funcionais**
 
-        RF1. O sistema deve gerar um arquivo de log ao ocorrer erros com as informações do estado em que o software estava.
+  RF1. O sistema deve gerar um arquivo de log ao ocorrer erros com as informações do estado em que o software estava.
 
-        RF2. O sistema será desenvolvido na linguagem de programação C#.
+  RF2. O sistema será desenvolvido na linguagem de programação C#.
 
-        RF3. O sistema será utilizada a IDE do Visual Studio 2015.
+  RF3. O sistema será utilizada a IDE do Visual Studio 2015.
 
-        RF4. O sistema deve ser capaz de realizar contas com números decimais grandes e sem perda de precisão.
+  RF4. O sistema deve ser capaz de realizar contas com números decimais grandes e sem perda de precisão.
 
 **Requisitos não funcionais**
 
-        RN1. O sistema utilizará como métrica para avaliação da eficiência o tempo decorrido entre o início da execução de um método até o fim deste.
+  RN1. O sistema utilizará como métrica para avaliação da eficiência o tempo decorrido entre o início da execução de um método até o fim deste.
 
 ### Modelos do sistema
 
