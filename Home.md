@@ -1,11 +1,11 @@
 ## Documento de Requisitos: Emulador de uma calculadora Casio
-### Prefácio
+### A - Prefácio
 
 O projeto visa aplicar atividades de Engenharia de Requisitos, Gerência de Projetos e Métodos ágeis em um projeto real de desenvolvimento de software, destinado para leitores que também estejam interessados em exemplos para elaboração de um Software.
 
 Versão atual 0.1 - versão no qual será feita a documentação dos requisitos
 
-### Introdução
+### B - Introdução
 
 No mundo acadêmico, é comum os casos em que estudantes de engenharia emprestam suas calculadoras para colegas fazerem provas ou para estudarem. Infelizmente, é igualmente comum que este período, que envolve o momento que emprestou até o momento que a pessoa devolveu, seja longo.
 Durante este período, o estudante que cedeu a calculadora pode vir a ficar solitário, sem a companhia de sua querida calculadora. Além disso, é surpreendente o número de alunos que não sabem utilizar nem metade das funções da calculadora, já que este tipo de coisa não é ensinada na universidade. Para evitar o incômodo de solicitar a devolução da calculadora e o constrangimento de não saber utiliza-la, decidimos criar um emulador de calculadora científica com instruções de utilização.
@@ -18,7 +18,7 @@ Segue abaixo um modelo de uma calculadora científica.
 
 ![Calculadora FX-82 MS](http://www.extra-imagens.com.br/Papelaria/Calculadora/Cientifica/158929/3858137/Calculadora-Cientifica-Casio-FX-82MS-158929.jpg)
 
-### Glossário
+### C - Glossário
 
 * Software: programas que comandam o funcionamento de um computador. Existe uma definição bem simples de software, em que o computador é dividido em software e hardware. Basicamente, hardware você pode quebrar e software você só consegue xingar.
 * Emulador: um emulador expõe as funções de um sistema para reproduzir seu comportamento, permitindo que um software criado para uma plataforma funcione em outra. (O software da calculadora científica foi criado para funcionar somente na calculadora científica, não necessariamente em um computador de propósito geral).
@@ -30,9 +30,9 @@ Segue abaixo um modelo de uma calculadora científica.
 * Área de transferência: recurso fornecido pelo sistema operacional para o armazenamento temporário e transferência de pequenas quantidades de dados.
 * Estudante de Engenharia: pessoas que aderiram ao estilo de vida de tomar 2L de café por dia, e varar madrugadas estudando para provas e fazendo trabalhos.
 
-### Definição de requisitos de usuário
+### D - Definição de requisitos de usuário
 
-**Requisitos Funcionais**
+**D1 - Requisitos Funcionais**
 
 RF1. O sistema deve ser capaz de executar as operações de uma calculadora científica comum no modo de cálculos básicos. São eles:
 * Cáculos aritméticos
@@ -65,29 +65,29 @@ RF7. O sistema deve ser capaz de mostrar ao usuário a definição das operaçõ
 RF8. O sistema possuirá um botão que copia o resultado para a área de transferência.
 
 
-**Requisitos não funcionais**
+**D2 - Requisitos não funcionais**
 
-* Confiabilidade
+* **D2.1 - Confiabilidade**
 
   RN1. O sistema deve ser capaz de ser reiniciado em caso de falha.
 
-* Eficiência
+* **D2.2 - Eficiência**
 
   RN2. O sistema deve chegar o mais próximo da eficiência de uma calculadora científica comum.
 
   RN3. O sistema deve computar o resultado de todas as operações em até 500ms.
 
-* Portabilidade
+* **D2.3 - Portabilidade**
 
   RN4. O sistema deve ser capaz de ser executado em computadores com sistema operacional Windows 7 ou mais recente.
 
-### Arquitetura do Sistema
+### E - Arquitetura do Sistema
 
 (em construção)
 
-### Especificação de requisitos do sistema
+### F - Especificação de requisitos do sistema
 
-**Requisitos Funcionais**
+**F1 - Requisitos Funcionais**
 
   RF1. O sistema deve gerar um arquivo de log ao ocorrer erros com as informações do estado em que o software estava.
 
@@ -97,23 +97,23 @@ RF8. O sistema possuirá um botão que copia o resultado para a área de transfe
 
   RF4. O sistema deve ser capaz de realizar contas com números decimais grandes e sem perda de precisão.
 
-**Requisitos não funcionais**
+**F2 - Requisitos não funcionais**
 
   RN1. O sistema utilizará como métrica para avaliação da eficiência o tempo decorrido entre o início da execução de um método até o fim deste.
 
-### Modelos do sistema
+### G - Modelos do sistema
 
 (em construção)
 
-### Evolução do sistema
+### H - Evolução do sistema
 
 Um sistema de emulação de calculadora científica é pouco suscetível a alterações. As funcionalidades principais (as funções da calculadora física) são bem definidas e não sofrerão alterações.
 As áreas que podem evoluir e tendem a sofrer alterações são relacionadas à interface gráfica e o sistema de ajuda e ensino ao usuário, que devem ser aprimoradas de acordo com feedback de usuários.
 
-### Apêndices
+### I - Apêndices
 
 (em construção)
 
-### Índice
+### J - Índice
 
 (em construção)
