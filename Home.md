@@ -56,7 +56,12 @@ RF3. O sistema deve ser capaz de reconhecer comandos que envolvem combinações 
 
 RF4. O sistema deve ser capaz de lançar uma mensagem de erro caso algum comando (ou combinação) não tenha sido implementado.
 
-RF5. O sistema deve verificar se as operações pedidas estão de acordo com as regras léxicas e sintáticas da calculadora (Ex: você não pode pedir para calcular o valor de algum número divido por zero).
+RF5. O sistema deve verificar se as operações pedidas estão de acordo com as regras léxicas e sintáticas da calculadora.
+* Não dividir por zero.
+* Não aceitar funções com número de parâmetros indevidos.
+* Não aceitar operadores aritméticos sem número entre eles.
+* Não aceitar raiz de número negativo.
+* Fazer fatorial apenas de números naturais.
 
 RF6. O sistema deve lançar mensagem de erro caso a operação pedida não se encaixe nas regras sintáticas da calculadora.
 
