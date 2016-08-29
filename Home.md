@@ -28,11 +28,14 @@ Segue abaixo um modelo de uma calculadora científica.
 
 * **A2 - Operações Básicas**
 
-  RF. Cáculos aritméticos
+  RF. O sistema deverá realizar cálculos aritméticos (multiplicação, divisão, subtração, soma). Exemplo: 5 x (9 + 7) =, deverá retornar 80.
 
-  RF. Operações com frações (cálculos fracionários, conversão decimal/fração, conversão de fração mista/fração imprópria).
+  RF. O sistema deverá realizar as seguintes operações com frações:
+  * Cálculos fracionários. Exemplo: 2![](http://goo.gl/nHCMT5)3 + 1![](http://goo.gl/nHCMT5)5 =, deverá retornar 13/15
+  * Conversão de decimal <-> fração. Exemplo: 2,75 =, deverá retornar 11/4
+  * Conversão de fração mista <-> fração imprópria. Exemplo: 1![](http://goo.gl/nHCMT5)2![](http://goo.gl/nHCMT5)3 =, deverá retornar 5/3
 
-  RF. Cálculos de porcentagem.
+  RF. O sistema deverá realizar cálculos com porcentagem. Exemplo: Para adicionar 15% a 2500 -> 2500 x 15 ![](http://goo.gl/vxgQgo) +, deverá resultar 2875
 
 * **A3 - Operações Avançadas**
 
