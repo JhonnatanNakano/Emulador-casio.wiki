@@ -64,31 +64,31 @@ Segue abaixo um modelo de uma calculadora científica.
 
     > Simplesmente digitar ![](http://goo.gl/dIKIBx) para que a última resposta seja arrendondada
 
-  RF. O sistema deverá suportar cálculos com memória.
+  RF8. O sistema deverá suportar cálculos com memória.
     > Exemplo: (23 + 9) - (45 x 2) utilizando memória fica. 23 ![](http://goo.gl/vwqi2c) 9 ![](http://goo.gl/0diS0b)--> 45 ![](http://goo.gl/ypYUVF) 2 ![](http://goo.gl/jWkbQT)--> ![](http://goo.gl/ZFgLQ5) ![](http://goo.gl/bzMwBB)
 
 * **A4 - Funções Científicas**
 
-  RF8. O sistema deverá realizar cálculos com funções trigonométricas e trigonométricas inversas.
+  RF9. O sistema deverá realizar cálculos com funções trigonométricas e trigonométricas inversas.
 
     > Exemplo 1: sin 63°52'41" = 0,897859012
     > Exemplo 2: cos(π/3 rad) = 0,5
     > Exemplo 3: cos^-1(√2 / 2) = 0,25
     > Exemplo 4: tan^-1(0,741) = 36,53844577°
 
-  RF9. O sistema deverá realizar cálculos com funções hiperbólicas e hiperbólicas inversas.
+  RF10. O sistema deverá realizar cálculos com funções hiperbólicas e hiperbólicas inversas.
 
     > Exemplo 1: sinh 3,6 = 18,28545536
     > Exemplo 2: sinh-1 30 = 4,094622224
 
-  RF10. O sistema deverá realizar cálculos com logaritmos decimais e naturais.
+  RF11. O sistema deverá realizar cálculos com logaritmos decimais e naturais.
 
     > Exemplo 1: log 1,23 = 0,089905111
     > Exemplo 2: ln e = 1
     > Exemplo 3: e^10 = 22026,46579
     > Exemplo 4: 10^(1,5) = 31,6227766
 
-  RF11. O sistema deverá realizar as seguintes funções de raízes e potências: 
+  RF12. O sistema deverá realizar as seguintes funções de raízes e potências: 
 
   * Raízes quadradas. 
 
@@ -126,17 +126,56 @@ Segue abaixo um modelo de uma calculadora científica.
 
     > Exemplo: Para determinar quantos valores diferentes de 4 dígitos podem ser produzidos usando números de 1 a 7, deve-se pressionar: 7 [shift] [nPr] 4 [=]. Deverá retornar 840.
 
-  RF12. O sistema deverá calcular conversão da unidade angular. Pressionar os botões [1] [2] ou [3] deverá converter o valor exibido para a unidade angular correspondente.
+  RF13. O sistema deverá calcular conversão da unidade angular. Pressionar os botões [1] [2] ou [3] deverá converter o valor exibido para a unidade angular correspondente.
 
     > Exemplo: Para converter 4,25 radianos para graus deve-se pressionar: [mode] ..... \[1](Deg) 4.25 [shift] [drg>] \[2](R) = . Deverá ser retornado 243.5070629
 
-  RF13. O sistema deverá calcular conversão de coordenadas (Polar e retangular).
+  RF14. O sistema deverá calcular conversão de coordenadas (Polar e retangular).
 
     > Exemplo: Para converter as coordenadas polares (r=2, θ=60°) para coordenadas retangulares (x,y)(Deg) deve-se pressionar: [shift] [Rec(] 2'60) = . Deverá ser retornado x = 1 e y = 1,732050808
 
-  RF14. O sistema deverá calcular cálculos com notação de engenharia.
+  RF15. O sistema deverá calcular cálculos com notação de engenharia.
 
     > Exemplo: Para converter 56.088 metros para quilômetros deve-se pressionar: 56088 = [ENG]. Deverá ser retornado 56,088 x 10³
+
+*  **A5 -Definições do dicionário**
+  
+  RN16. O sistema deve permitir que o usuário visualize a definição da operação de soma com a seguinte orientação de uso 
+    > Soma: Utilizado para somar dois termos
+    
+    > Exemplo: 2 + 2, 2/3 + 3.14, ans + 4, √2 + sin 63°52'41"
+
+  RN17. O sistema deve permitir que o usuário visualize a definição da operação de multiplicação com a seguinte orientação de uso
+    > Multiplicação: Utilizado para multiplicar dois termos
+
+    > Exemplo: 2 * 2, 2/3 * 3.14, ans * 4, √2 * sin 63°52'41"
+
+  RN18. O sistema deve permitir que o usuário visualize a definição da operação de divisão com a seguinte orientação de uso
+    > Divisão: Utilizado para dividir dois termos
+
+    > Exemplo: 2 / 2, ans / 4, √2 / sin 63°52'41"
+
+    > Exceção: Não pode dividir um termo por zero
+
+  RN19. O sistema deve permitir que o usuário visualize a definição da operação de subtração com a seguinte orientação de uso
+    > Subtração: Utilizado para subtrair dois termos
+
+    > Exemplo: 2 - 2, 2/3 - 3.14, ans - 4, √2 - sin 63°52'41"
+
+  RN20. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18149340/94343fe8-6fad-11e6-8a29-9f3e26032c75.png) com a seguinte orientação de uso:
+    > Normal: Algarismo um
+
+    > Shift: Utilizado para obter os seguintes símbolos estatístico:
+
+    > ![](https://cloud.githubusercontent.com/assets/21039110/18149646/691491f8-6faf-11e6-8700-2bd1d283f8b4.png)
+
+    > Exemplo: Para calcular n, ![](https://cloud.githubusercontent.com/assets/21039110/18149788/5f0fcc08-6fb0-11e6-9068-620fe49c3e5c.png), ![](https://cloud.githubusercontent.com/assets/21039110/18149786/5d488752-6fb0-11e6-9996-475450979191.png) para os seguintes dados: 55, 54, 51, 55, 53, 53, 54, 52.
+
+    > Numero de dados (n) = 8.  [shift][S-SUM][3] =
+
+    > Soma dos valores (![](https://cloud.githubusercontent.com/assets/21039110/18149788/5f0fcc08-6fb0-11e6-9068-620fe49c3e5c.png)) = 427. [shift][S-SUM][2] = 
+
+    > Soma de quadrados dos valores (![](https://cloud.githubusercontent.com/assets/21039110/18149786/5d488752-6fb0-11e6-9996-475450979191.png)) = 22805. [shift][S-SUM][1] =
 
 ### B - Requisitos não funcionais
 
