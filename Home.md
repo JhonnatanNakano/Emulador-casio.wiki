@@ -3,7 +3,7 @@
 
 O projeto visa aplicar atividades de Engenharia de Requisitos, Gerência de Projetos e Métodos ágeis em um projeto real de desenvolvimento de software, destinado para leitores que também estejam interessados em exemplos para elaboração de um Software.
 
-Versão atual 0.1 - versão no qual será feita a documentação dos requisitos
+Versão atual 0.5
 
 ### Introdução
 
@@ -128,7 +128,7 @@ Segue abaixo um modelo de uma calculadora científica.
 
   RF12. O sistema deverá calcular conversão da unidade angular. Pressionar os botões [1] [2] ou [3] deverá converter o valor exibido para a unidade angular correspondente.
 
-    > Exemplo: Para converter 4,25 radianos para graus deve-se pressionar: [mode] ..... [1](Deg) 4.25 [shift] [drg>] [2](R) = . Deverá ser retornado 243.5070629
+    > Exemplo: Para converter 4,25 radianos para graus deve-se pressionar: [mode] ..... \[1](Deg) 4.25 [shift] [drg>] \[2](R) = . Deverá ser retornado 243.5070629
 
   RF13. O sistema deverá calcular conversão de coordenadas (Polar e retangular).
 
