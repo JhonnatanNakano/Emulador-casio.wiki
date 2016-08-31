@@ -28,22 +28,44 @@ Segue abaixo um modelo de uma calculadora científica.
 
 * **A2 - Operações Básicas**
 
-  RF. O sistema deverá realizar cálculos aritméticos (multiplicação, divisão, subtração, soma). Exemplo: 5 x (9 + 7) =, deverá retornar 80.
+  RF. O sistema deverá realizar cálculos aritméticos (multiplicação, divisão, subtração, soma). 
+
+    > Exemplo: 5 x (9 + 7) =, deverá retornar 80.
 
   RF. O sistema deverá realizar as seguintes operações com frações:
-  * Cálculos fracionários. Exemplo: 2![](http://goo.gl/nHCMT5)3 + 1![](http://goo.gl/nHCMT5)5 =, deverá retornar 13/15
-  * Conversão de decimal <-> fração. Exemplo: 2,75 =, deverá retornar 11/4
-  * Conversão de fração mista <-> fração imprópria. Exemplo: 1![](http://goo.gl/nHCMT5)2![](http://goo.gl/nHCMT5)3 =, deverá retornar 5/3
+  * Cálculos fracionários. 
 
-  RF. O sistema deverá realizar cálculos com porcentagem. Exemplo: Para adicionar 15% a 2500 -> 2500 x 15 ![](http://goo.gl/vxgQgo) +, deverá resultar 2875
+    > Exemplo: 2![](http://goo.gl/nHCMT5)3 + 1![](http://goo.gl/nHCMT5)5 =, deverá retornar 13/15
+  * Conversão de decimal <-> fração. 
+
+    > Exemplo: 2,75 =, deverá retornar 11/4
+  * Conversão de fração mista <-> fração imprópria. 
+
+    > Exemplo: 1![](http://goo.gl/nHCMT5)2![](http://goo.gl/nHCMT5)3 =, deverá retornar 5/3
+
+  RF. O sistema deverá realizar cálculos com porcentagem. 
+
+    > Exemplo: Para adicionar 15% a 2500 -> 2500 x 15 ![](http://goo.gl/vxgQgo) +, deverá resultar 2875
 
 * **A3 - Operações Avançadas**
 
-  RF. Cálculos com graus, minutos e segundos.
+  RF. O sistema deverá realizar cálculos com graus, minutos e segundos. 
 
-  RF. FIX, SCI, RND (deve suportar a notação com números de casas decimais, dígitos significativos e exibição exponencial).
+    > Exemplo: Para executar o executar o seguinte cálculo: 12(graus)34(minutos)56(segundos) x 3,45. Terá que executar os seguintes comandos: 12 ![](http://goo.gl/YU6UVe)34 ![](http://goo.gl/YU6UVe) 56 ![](http://goo.gl/YU6UVe) ![](http://goo.gl/ypYUVF) 3.45 ![](http://goo.gl/zoE5bE). Resultando em 43(graus)24(minutos)31.2(segundos).
 
-  RF. Cálculos com memória.
+  RF. O sistema deverá suportar comandos FIX, SCI, RND.
+  * FIX: Número de casas decimais fixas. 
+
+    > Exemplo: Especificar três casas decimais. Pressionar a tecla ![](http://goo.gl/sGwYnk) até exibir a tela de FIX(1), SCI(2), NORM(3), apertar 1(FIX) e depois 3.
+  * SCI: Número de dígitos significativos. 
+
+    > Exemplo: Exibir resultado com dois dígitos significativos. Pressionar a tecla ![](http://goo.gl/sGwYnk) até exibir a tela de FIX(1), SCI(2), NORM(3), apertar 2(SCI) e depois 2.
+  * RND: Arrendondamento interno. 
+
+    > Simplesmente digitar ![](http://goo.gl/dIKIBx) para que a última resposta seja arrendondada
+
+  RF. O sistema deverá suportar cálculos com memória.
+    > Exemplo: (23 + 9) - (45 x 2) utilizando memória fica. 23 ![](http://goo.gl/vwqi2c) 9 ![](http://goo.gl/0diS0b)--> 45 ![](http://goo.gl/ypYUVF) 2 ![](http://goo.gl/jWkbQT)--> ![](http://goo.gl/ZFgLQ5) ![](http://goo.gl/bzMwBB)
 
 * **A4 - Funções Científicas**
 
