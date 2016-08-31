@@ -69,14 +69,62 @@ Segue abaixo um modelo de uma calculadora científica.
 
 * **A4 - Funções Científicas**
 
-  RF. Funções trigonométricas/trigonométricas inversas.
+  RF. O sistema deverá realizar cálculos com funções trigonométricas e trigonométricas inversas.
 
-  RF. Funções hiperbólicas/hiperbólicas inversas. 
+    > Exemplo 1: sin 63°52'41" = 0,897859012
+    > Exemplo 2: cos(π/3 rad) = 0,5
+    > Exemplo 3: cos^-1(√2 / 2) = 0,25
+    > Exemplo 4: tan^-1(0,741) = 36,53844577°
 
-  RF. Logaritmos decimais e naturais/antilogaritmos.
+  RF. O sistema deverá realizar cálculos com funções hiperbólicas e hiperbólicas inversas.
 
-  RF. Raízes quadradas, raízes cúbicas, raízes, quadrados, cubos, recíprocas, fatorais, números aleatórios, pi(π) e 
-permutação/combinação
+    > Exemplo 1: sinh 3,6 = 18,28545536
+    > Exemplo 2: sinh-1 30 = 4,094622224
+
+  RF. O sistema deverá realizar cálculos com logaritmos decimais e naturais.
+
+    > Exemplo 1: log 1,23 = 0,089905111
+    > Exemplo 2: ln e = 1
+    > Exemplo 3: e^10 = 22026,46579
+    > Exemplo 4: 10^(1,5) = 31,6227766
+
+  RF. O sistema deverá realizar as seguintes funções de raízes e potências: 
+
+  * Raízes quadradas. 
+
+    > Exemplo: √2 + √3 x √5 = 5,287196909
+
+  * Raízes cúbicas. 
+
+    > Exemplo: ∛5 + ∛-27 = -1290024053
+
+  * Raízes genéricas. 
+
+    > Exemplo: 123^(1/7) = 1,988647795
+
+  * Quadrados. 
+
+    > Exemplo: 123 + 30² = 1023
+
+  * Cubos. 
+
+    > Exemplo: 12³ = 1728
+
+  * Recíprocas. 
+
+    > Exemplo: (1/(1/3 - 1/4)) = 12
+
+  * Fatoriais. 
+
+    > Exemplo: 8! = 40320
+
+  * pi(π).
+
+    > Exemplo: 3π = 9,424777961
+
+  * Permutação/combinação.
+
+    > Exemplo: Para determinar quantos valores diferentes de 4 dígitos podem ser produzidos usando números de 1 a 7, deve-se pressionar: 7 [shift] [nPr] 4 [=]. Deverá retornar 840.
 
   RF. Conversão da unidade angular.
 
