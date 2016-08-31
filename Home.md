@@ -168,7 +168,7 @@ Segue abaixo um modelo de uma calculadora científica.
 
   RN10. O sistema será desenvolvido na linguagem de programação C#.
 
-  RN11. O sistema será utilizada a IDE do Visual Studio 2015.
+  RN11. O sistema será desenvolvido utilizando a IDE do Visual Studio 2015.
 
 ### Glossário
 
