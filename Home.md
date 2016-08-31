@@ -22,17 +22,17 @@ Segue abaixo um modelo de uma calculadora científica.
 
 * **A1 - Diversos**
 
-  RF. O sistema deve ser capaz de mostrar ao usuário a definição das operações relacionadas à cada botão, instruções de como utiliza-lo e exemplo de uso.
+  RF1. O sistema deve ser capaz de mostrar ao usuário a definição das operações relacionadas à cada botão, instruções de como utiliza-lo e exemplo de uso.
 
-  RF. O sistema possuirá um botão que copia o resultado para a área de transferência.
+  RF2. O sistema possuirá um botão que copia o resultado para a área de transferência.
 
 * **A2 - Operações Básicas**
 
-  RF. O sistema deverá realizar cálculos aritméticos (multiplicação, divisão, subtração, soma). 
+  RF3. O sistema deverá realizar cálculos aritméticos (multiplicação, divisão, subtração, soma). 
 
     > Exemplo: 5 x (9 + 7) =, deverá retornar 80.
 
-  RF. O sistema deverá realizar as seguintes operações com frações:
+  RF4. O sistema deverá realizar as seguintes operações com frações:
   * Cálculos fracionários. 
 
     > Exemplo: 2![](http://goo.gl/nHCMT5)3 + 1![](http://goo.gl/nHCMT5)5 =, deverá retornar 13/15
@@ -43,17 +43,17 @@ Segue abaixo um modelo de uma calculadora científica.
 
     > Exemplo: 1![](http://goo.gl/nHCMT5)2![](http://goo.gl/nHCMT5)3 =, deverá retornar 5/3
 
-  RF. O sistema deverá realizar cálculos com porcentagem. 
+  RF5. O sistema deverá realizar cálculos com porcentagem. 
 
     > Exemplo: Para adicionar 15% a 2500 -> 2500 x 15 ![](http://goo.gl/vxgQgo) +, deverá resultar 2875
 
 * **A3 - Operações Avançadas**
 
-  RF. O sistema deverá realizar cálculos com graus, minutos e segundos. 
+  RF6. O sistema deverá realizar cálculos com graus, minutos e segundos. 
 
     > Exemplo: Para executar o executar o seguinte cálculo: 12(graus)34(minutos)56(segundos) x 3,45. Terá que executar os seguintes comandos: 12 ![](http://goo.gl/YU6UVe)34 ![](http://goo.gl/YU6UVe) 56 ![](http://goo.gl/YU6UVe) ![](http://goo.gl/ypYUVF) 3.45 ![](http://goo.gl/zoE5bE). Resultando em 43(graus)24(minutos)31.2(segundos).
 
-  RF. O sistema deverá suportar comandos FIX, SCI, RND.
+  RF7. O sistema deverá suportar comandos FIX, SCI, RND.
   * FIX: Número de casas decimais fixas. 
 
     > Exemplo: Especificar três casas decimais. Pressionar a tecla ![](http://goo.gl/sGwYnk) até exibir a tela de FIX(1), SCI(2), NORM(3), apertar 1(FIX) e depois 3.
@@ -69,26 +69,26 @@ Segue abaixo um modelo de uma calculadora científica.
 
 * **A4 - Funções Científicas**
 
-  RF. O sistema deverá realizar cálculos com funções trigonométricas e trigonométricas inversas.
+  RF8. O sistema deverá realizar cálculos com funções trigonométricas e trigonométricas inversas.
 
     > Exemplo 1: sin 63°52'41" = 0,897859012
     > Exemplo 2: cos(π/3 rad) = 0,5
     > Exemplo 3: cos^-1(√2 / 2) = 0,25
     > Exemplo 4: tan^-1(0,741) = 36,53844577°
 
-  RF. O sistema deverá realizar cálculos com funções hiperbólicas e hiperbólicas inversas.
+  RF9. O sistema deverá realizar cálculos com funções hiperbólicas e hiperbólicas inversas.
 
     > Exemplo 1: sinh 3,6 = 18,28545536
     > Exemplo 2: sinh-1 30 = 4,094622224
 
-  RF. O sistema deverá realizar cálculos com logaritmos decimais e naturais.
+  RF10. O sistema deverá realizar cálculos com logaritmos decimais e naturais.
 
     > Exemplo 1: log 1,23 = 0,089905111
     > Exemplo 2: ln e = 1
     > Exemplo 3: e^10 = 22026,46579
     > Exemplo 4: 10^(1,5) = 31,6227766
 
-  RF. O sistema deverá realizar as seguintes funções de raízes e potências: 
+  RF11. O sistema deverá realizar as seguintes funções de raízes e potências: 
 
   * Raízes quadradas. 
 
@@ -126,11 +126,17 @@ Segue abaixo um modelo de uma calculadora científica.
 
     > Exemplo: Para determinar quantos valores diferentes de 4 dígitos podem ser produzidos usando números de 1 a 7, deve-se pressionar: 7 [shift] [nPr] 4 [=]. Deverá retornar 840.
 
-  RF. Conversão da unidade angular.
+  RF12. O sistema deverá calcular conversão da unidade angular. Pressionar os botões [1] [2] ou [3] deverá converter o valor exibido para a unidade angular correspondente.
 
-  RF. Conversão de coordenadas (Polar e retangular).
+    > Exemplo: Para converter 4,25 radianos para graus deve-se pressionar: [mode] ..... [1](Deg) 4.25 [shift] [drg>] [2](R) = . Deverá ser retornado 243.5070629
 
-  RF. Cálculos com notação de engenharia.
+  RF13. O sistema deverá calcular conversão de coordenadas (Polar e retangular).
+
+    > Exemplo: Para converter as coordenadas polares (r=2, θ=60°) para coordenadas retangulares (x,y)(Deg) deve-se pressionar: [shift] [Rec(] 2'60) = . Deverá ser retornado x = 1 e y = 1,732050808
+
+  RF14. O sistema deverá calcular cálculos com notação de engenharia.
+
+    > Exemplo: Para converter 56.088 metros para quilômetros deve-se pressionar: 56088 = [ENG]. Deverá ser retornado 56,088 x 10³
 
 ### B - Requisitos não funcionais
 
