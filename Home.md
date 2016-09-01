@@ -229,6 +229,44 @@ Segue abaixo um modelo de uma calculadora científica.
 
     > Exemplo: Quando a definição de dígitos de exibição for Fix 3, o resultado de 10/3 é exibido com 3,333, mas a calculadora preserva o valor 3,333333333333333 (15 dígitos) para cálculos. No caso de [SHIFT] [Rnd] [=] -> 3,333; tanto o valor exibido como o valor interno da calculadora tornam-se 3,333. Por causa disso, uma série de cálculos produzirá resultados diferentes dependendo de Rnd se usado (Rnd(10/3) * 3 = 9,999) ou não (10/3 * 3 = 10).
 
+  RF30. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18185160/484e461a-706a-11e6-95dd-02223734e091.png) com a seguinte orientação de uso:
+
+    > Normal: Ponto decimal.
+
+    > SHIFT: Gera valores aleatórios de 0,000 a 0,999.
+
+  RF31. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18185174/5403efd2-706a-11e6-8622-50417655279a.png) com a seguinte orientação de uso:
+
+    > Normal: Exponencial. Utilizado para potenciação de um termo.
+
+    > Exemplo: 2^5= -> [2][EXP][5][=]
+
+    > SHIFT: valor de pi
+
+  RF32. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18185183/619e0fe2-706a-11e6-8c0b-126f8d2a60ea.png) com a seguinte orientação de uso:
+
+    > Normal: Pressionar a tecla [Ans] chama o último resultado obtido, que você pode usar num cálculo subsequente. A memória de resposta pode armazenar até 12 dígitos para a mantissa e dois dígitos para o expoente. Pressionar uma tecla de operador enquanto um resultado está exibido faz que o valor exibido mude para Ans, indicando que esse é valor que está armazenado atualmente na memória de resposta.
+
+    > O resultado de um cálculo também pode ser usado com um função do tipo A subsequente( x², x³, x^(-1), x!, [DRG]), +, -, ^(x^y), raízes genéricas, multiplicação, divisão, nPr, e nCr.
+
+    > Exceção: O conteúdo da memória de resposta não é atualizado se a operação realizada por uma das operações de teclas acima produz um erro.
+
+  RF33. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18185192/6f438852-706a-11e6-85f8-995bb7dafcbf.png) com a seguinte orientação de uso:
+
+    > Normal: Toda vez que é pressionado depois de introduzir valores ou uma expressão, o conteúdo da memória é atualizado automaticamente com o armazenamento do resultado calculado.
+
+    > SHIFT: Cálculos de porcentagem
+
+    > Exemplo 1: Para calcular 12% de 1500 -> 1500[*]12[SHIFT][%]
+
+    > Exemplo 2: Para calcular a porcentagem de 660 contra 880 -> 660 ![](http://goo.gl/fEBcP5) 880 [SHIFT][%]
+
+    > Exemplo 3: Para adicionar 15% a 2500
+
+  RF34. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18185200/7b3fed44-706a-11e6-9ba4-b457aefb6b6b.png) com a seguinte orientação de uso:
+
+  RF35. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18185215/86734e86-706a-11e6-9d80-91ab339b32df.png) com a seguinte orientação de uso:
+
 ### B - Requisitos não funcionais
 
 * **B1 - Lançamento de erro**
