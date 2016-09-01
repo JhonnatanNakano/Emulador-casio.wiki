@@ -267,6 +267,138 @@ Segue abaixo um modelo de uma calculadora científica.
 
   RF35. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18185215/86734e86-706a-11e6-9d80-91ab339b32df.png) com a seguinte orientação de uso:
 
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186604/a9a16bac-7071-11e6-872d-c499710d7b30.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT: 
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186607/b25c104e-7071-11e6-96ea-f49246f8b6e2.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT: 
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186614/b651e57a-7071-11e6-90a9-c0bdcccbaee3.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT: 
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186615/b94b64e0-7071-11e6-9d07-8fdafc095353.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT: 
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186618/beb9c7c8-7071-11e6-826a-5acf01a409ad.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT: 
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186624/c2563f56-7071-11e6-8677-c26d3831feb5.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT: 
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186627/c869f8b0-7071-11e6-9807-8f1f7aac3953.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT:  
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186633/cdd320d8-7071-11e6-8aca-3ddcf178d0b1.png) com a seguinte orientação de uso:
+
+    > Normal:
+	
+    > SHIFT:  
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186637/d2ee0d76-7071-11e6-8e40-a677ec4c9e1a.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT: 
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186639/d6f2f6de-7071-11e6-8b63-c3c36a17ff18.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT: 
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186644/db96d0a2-7071-11e6-8107-3fffb312912a.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT: 
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186646/e14fdcd2-7071-11e6-8f67-b256a669f51c.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT:  
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186649/e9024988-7071-11e6-9757-349797b3fe39.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT: 
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186657/f49c523e-7071-11e6-84f9-2cef9cc07e94.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT:  
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186663/f7ca8b60-7071-11e6-9308-ab19f0baf01e.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT: 
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186665/fbfb2af0-7071-11e6-9ed8-a7b69e09a561.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT: 
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186669/009100e4-7072-11e6-81c0-0c1e733c9311.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT: 
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186671/0345c59a-7072-11e6-96a6-45f1ff14bfa0.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT:  
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186676/0c2f27e6-7072-11e6-9e63-0a2739478dbd.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT:  
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186685/1425c72a-7072-11e6-9a70-725211de98e9.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT:  
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186689/18a8d4b8-7072-11e6-9bc4-d2c7b1f27b0e.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT:  
+	
+  RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186692/1d7b03da-7072-11e6-8be5-9224063cb651.png) com a seguinte orientação de uso:
+
+    > Normal: 
+	
+    > SHIFT: 
+
 ### B - Requisitos não funcionais
 
 * **B1 - Lançamento de erro**
