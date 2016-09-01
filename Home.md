@@ -283,35 +283,37 @@ Segue abaixo um modelo de uma calculadora científica.
 
     > SHIFT: Desliga a calculadora.
 
-  RF36. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18187390/04fdf510-7077-11e6-9ed6-8255c5867504.png) com a seguinte orientação de uso:
+  RF36. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18187665/8b35eec4-7079-11e6-8326-9ee0d2f11326.png) com a seguinte orientação de uso:
 
-    > Normal: 
-	
-    > SHIFT: 
+    > Direcionais para caminhar na horizontal e vertical de operações, que facilita a correção de erros ao escrever a operação, ou para navegamento em funções.
 
   RF37. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18187388/ff5910c2-7076-11e6-99c6-0ea43413a0cf.png) com a seguinte orientação de uso:
 
-    > Normal: 
-	
-    > SHIFT: 
+    > Liga a calculadora.
 
   RF38. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18187386/f7bcb148-7076-11e6-9124-b4bfa225a064.png) com a seguinte orientação de uso:
 
-    > Normal: 
+    > Normal: Apertando uma vez, você poderá executar os tipos de cálculos abaixo:
+
+    > ![](https://cloud.githubusercontent.com/assets/21039110/18187852/24d0c54e-707b-11e6-9863-9e51557187eb.png)
+
+    > Pressionar a tecla [MODE] mais de uma vez exibe as telas de configuração adicionais.
 	
-    > SHIFT: 
+    > SHIFT: Utilizado para retornar o modo de cálculo e configuração às predefinições iniciais mostradas abaixo, pressione [SHIFT][2][=].
+
+    > ![](https://cloud.githubusercontent.com/assets/21039110/18187971/026f2aa8-707c-11e6-8453-cb3f671c8e5b.png)
+
+    > [SHIFT][CLR][3][=] -> inicializa o modo e configuração da calculadora, e apaga a memória de releitura e variáveis
+
+    > [SHIFT][CLR][1][=] -> apaga os valores designados para todas as variáveis
 
   RF39. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18187384/f3fbd476-7076-11e6-9e66-4961f1abcdd8.png) com a seguinte orientação de uso:
 
-    > Normal: 
-	
-    > SHIFT: 
+    > É uma tecla modificadora que disponibiliza funções alternativas (escritas em vermelho) às outras teclas.
 
   RF40. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18187380/eea72d22-7076-11e6-97b5-38dfc1e4ac01.png) com a seguinte orientação de uso:
 
-    > Normal: 
-	
-    > SHIFT: 
+    > É uma tecla modificadora que disponibiliza funções alternativas (escritas em laranja) às outras teclas.
 
   RF41. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186604/a9a16bac-7071-11e6-872d-c499710d7b30.png) com a seguinte orientação de uso:
 
