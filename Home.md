@@ -261,11 +261,27 @@ Segue abaixo um modelo de uma calculadora científica.
 
     > Exemplo 2: Para calcular a porcentagem de 660 contra 880 -> 660 ![](http://goo.gl/fEBcP5) 880 [SHIFT][%]
 
-    > Exemplo 3: Para adicionar 15% a 2500
+    > Exemplo 3: Para adicionar 15% a 2500 -> 2500[*]15[SHIFT][%][+]
+
+    > Exemplo 4: Para descontar 25% de 3500 -> 3500[*]25[SHIFT][%][-]
+
+    > Exemplo 5: Para descontar a soma de 168, 98 e 734 em 20% -> 168[+]98[+[734][=][Ans][SHIFT][STO][A] -> [ALPHA][A][*]20[SHIFT][%][-]
+
+    > Exemplo 6: Se 300 gramas são adicionadas a uma amostra de teste que pesa originalmente 500 gramas, qual é a porcentagem de aumento do peso? -> 300[+]500[SHIFT][%]
+
+    > Exemplo 7: Qual é a mudança de porcentagem quando um valor é aumentado de 40 para 46? -> 46[-]40[SHIFT][%]
 
   RF34. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18185200/7b3fed44-706a-11e6-9ba4-b457aefb6b6b.png) com a seguinte orientação de uso:
 
+    > Normal: Pressione para apagar o número ou função na posição atual do cursor.
+
+    > SHIFT: Pressione para mudar para um cursor de inserção ![](https://cloud.githubusercontent.com/assets/21039110/18187251/096cccf8-7076-11e6-9124-bc7f8b3ad090.png). Introduzir algo enquanto o cursor de inserção está no mostrador insere os dados na posição do cursor de inserção. Pressionar [INS] ou [=] restaura o cursosr normal desde o cursor de inserção.
+
   RF35. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18185215/86734e86-706a-11e6-9d80-91ab339b32df.png) com a seguinte orientação de uso:
+
+    > Normal: Apaga toda operação feita até o momento(não apaga a memória de releitura e, portanto, você pode chamar o último cálculo mesmo depois de pressionar [AC]). Pode ser pressionado para cancelar mensagens de erro. 
+
+    > SHIFT: Desliga a calculadora.
 
   RF. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186604/a9a16bac-7071-11e6-872d-c499710d7b30.png) com a seguinte orientação de uso:
 
