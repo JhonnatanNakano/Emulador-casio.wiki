@@ -140,42 +140,94 @@ Segue abaixo um modelo de uma calculadora científica.
 
 *  **A5 -Definições do dicionário**
   
-  RN16. O sistema deve permitir que o usuário visualize a definição da operação de soma com a seguinte orientação de uso 
+  RF16. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18151146/f1e7bedc-6fba-11e6-8544-dd5558ee7f21.png) com a seguinte orientação de uso:
     > Soma: Utilizado para somar dois termos
     
     > Exemplo: 2 + 2, 2/3 + 3.14, ans + 4, √2 + sin 63°52'41"
 
-  RN17. O sistema deve permitir que o usuário visualize a definição da operação de multiplicação com a seguinte orientação de uso
+  RF17. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18151136/de5f9416-6fba-11e6-90d8-3854d3089c48.png) com a seguinte orientação de uso:
     > Multiplicação: Utilizado para multiplicar dois termos
 
     > Exemplo: 2 * 2, 2/3 * 3.14, ans * 4, √2 * sin 63°52'41"
 
-  RN18. O sistema deve permitir que o usuário visualize a definição da operação de divisão com a seguinte orientação de uso
+  RF18. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18151141/e99ee8d6-6fba-11e6-9d8f-859a479faca1.png) com a seguinte orientação de uso:
     > Divisão: Utilizado para dividir dois termos
 
     > Exemplo: 2 / 2, ans / 4, √2 / sin 63°52'41"
 
     > Exceção: Não pode dividir um termo por zero
 
-  RN19. O sistema deve permitir que o usuário visualize a definição da operação de subtração com a seguinte orientação de uso
+  RF19. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18151147/fa801e40-6fba-11e6-8019-f3b401a48938.png) com a seguinte orientação de uso:
     > Subtração: Utilizado para subtrair dois termos
 
     > Exemplo: 2 - 2, 2/3 - 3.14, ans - 4, √2 - sin 63°52'41"
 
-  RN20. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18149340/94343fe8-6fad-11e6-8a29-9f3e26032c75.png) com a seguinte orientação de uso:
+  RF20. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18149340/94343fe8-6fad-11e6-8a29-9f3e26032c75.png) com a seguinte orientação de uso:
     > Normal: Algarismo um
 
-    > Shift: Utilizado para obter os seguintes símbolos estatístico:
+    > SHIFT: Utilizado para obter os seguintes símbolos estatístico:
 
     > ![](https://cloud.githubusercontent.com/assets/21039110/18149646/691491f8-6faf-11e6-8700-2bd1d283f8b4.png)
 
     > Exemplo: Para calcular n, ![](https://cloud.githubusercontent.com/assets/21039110/18149788/5f0fcc08-6fb0-11e6-9068-620fe49c3e5c.png), ![](https://cloud.githubusercontent.com/assets/21039110/18149786/5d488752-6fb0-11e6-9996-475450979191.png) para os seguintes dados: 55, 54, 51, 55, 53, 53, 54, 52.
 
-    > Numero de dados (n) = 8.  [shift][S-SUM][3] =
+    > Numero de dados (n) = 8 ->  [SHIFT] [S-SUM] [3] [=]
 
-    > Soma dos valores (![](https://cloud.githubusercontent.com/assets/21039110/18149788/5f0fcc08-6fb0-11e6-9068-620fe49c3e5c.png)) = 427. [shift][S-SUM][2] = 
+    > Soma dos valores (![](https://cloud.githubusercontent.com/assets/21039110/18149788/5f0fcc08-6fb0-11e6-9068-620fe49c3e5c.png)) = 427 -> [SHIFT] [S-SUM] [2] [=] 
 
-    > Soma de quadrados dos valores (![](https://cloud.githubusercontent.com/assets/21039110/18149786/5d488752-6fb0-11e6-9996-475450979191.png)) = 22805. [shift][S-SUM][1] =
+    > Soma de quadrados dos valores (![](https://cloud.githubusercontent.com/assets/21039110/18149786/5d488752-6fb0-11e6-9996-475450979191.png)) = 22805 -> [SHIFT] [S-SUM] [1] [=]
+
+  RF21. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18149436/14001044-6fae-11e6-9746-0e01b607245c.png) com a seguinte orientação de uso:
+
+    > Normal: Algarismo dois
+
+    > SHIFT: Utilizado para obter os seguintes símbolos estatísticos:
+
+    > ![](https://cloud.githubusercontent.com/assets/21039110/18150496/322b95dc-6fb5-11e6-92f1-a463fc04cea0.png)
+
+    > Exemplo: Para calcular ![](https://cloud.githubusercontent.com/assets/21039110/18150517/7b7f1e84-6fb5-11e6-98e9-a136c14acb8f.png), ![](https://cloud.githubusercontent.com/assets/21039110/18150522/89149e20-6fb5-11e6-91cd-ace6afed4967.png), ![](https://cloud.githubusercontent.com/assets/21039110/18150528/936a30f6-6fb5-11e6-9d4a-02bea2647a3f.png) para os seguintes dados: 55, 54, 51, 55, 53, 53, 54, 52.
+
+    > Desvio padrão de amostra (![](https://cloud.githubusercontent.com/assets/21039110/18150528/936a30f6-6fb5-11e6-9d4a-02bea2647a3f.png)) = 1,407885953 -> [SHIFT] [S-VAR] [3] [=]
+
+    > Desvio padrão populacional (![](https://cloud.githubusercontent.com/assets/21039110/18150522/89149e20-6fb5-11e6-91cd-ace6afed4967.png)) = 1,316956719 -> [SHIFT] [S-VAR] [2] [=]
+
+    > Média aritmética (![](https://cloud.githubusercontent.com/assets/21039110/18150517/7b7f1e84-6fb5-11e6-98e9-a136c14acb8f.png)) = 53,375 -> [SHIFT] [S-VAR] [1] [=]
+
+  RF22. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18149437/15dec43c-6fae-11e6-936e-0617b45e74d4.png) com a seguinte orientação de uso:
+
+    > Normal: Algarismo 3
+
+  RF23. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18149439/18f56bee-6fae-11e6-9df7-6bba19df1441.png) com a seguinte orientação de uso:
+
+    > Normal: Algarismo 4
+
+  RF24. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18149441/1a2d4810-6fae-11e6-80f9-f333fbedf230.png) com a seguinte orientação de uso:
+
+    > Normal: Algarismo 5
+
+  RF25. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18149442/1b693d6a-6fae-11e6-9fb1-b5be6b4b20b1.png) com a seguinte orientação de uso:
+
+    > Normal: Algarismo 6
+
+  RF26. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18149443/1cb86a24-6fae-11e6-9cf1-d423ef375e59.png) com a seguinte orientação de uso:
+
+    > Normal: Algarismo 7
+
+  RF27. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18149444/1db3426e-6fae-11e6-97e5-56d8bf351e29.png) com a seguinte orientação de uso:
+
+    > Normal: Algarismo 8
+
+  RF28. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18149446/215de982-6fae-11e6-9fcf-24007939d13f.png) com a seguinte orientação de uso:
+
+    > Normal: Algarismo 9
+
+  RF29. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18150804/a6f26916-6fb7-11e6-94b9-0e601e489f86.png) com a seguinte orientação de uso:
+
+    > Normal: Algarismo 0
+
+    > SHIFT: Arrendondamento interno. O argumento desta função torna-se um valor decimal e, em seguida, é arrendondado segundo o numero atual definido de dígitos de exibição (Norm, Fix ou Sci). Com Norm o argumento é arrendondado para 10 dígitos. Com Fix e Sci, o argumento é arrendondado para o dígito especificado.
+
+    > Exemplo: Quando a definição de dígitos de exibição for Fix 3, o resultado de 10/3 é exibido com 3,333, mas a calculadora preserva o valor 3,333333333333333 (15 dígitos) para cálculos. No caso de [SHIFT] [Rnd] [=] -> 3,333; tanto o valor exibido como o valor interno da calculadora tornam-se 3,333. Por causa disso, uma série de cálculos produzirá resultados diferentes dependendo de Rnd se usado (Rnd(10/3) * 3 = 9,999) ou não (10/3 * 3 = 10).
 
 ### B - Requisitos não funcionais
 
