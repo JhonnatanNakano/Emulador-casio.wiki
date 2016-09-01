@@ -140,7 +140,7 @@ Segue abaixo um modelo de uma calculadora científica.
 
 *  **A5 -Definições do dicionário**
   
-  RF16. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/21039110/18151146/f1e7bedc-6fba-11e6-8544-dd5558ee7f21.png) com a seguinte orientação de uso:
+  RF16. O sistema deve permitir que o usuário visualize a definição do botão ![](http://i.imgur.com/ahjfvxP.png)![](https://cloud.githubusercontent.com/assets/21039110/18151146/f1e7bedc-6fba-11e6-8544-dd5558ee7f21.png) com a seguinte orientação de uso:
     > Soma: Utilizado para somar dois termos
     
     > Exemplo: 2 + 2, 2/3 + 3.14, ans + 4, √2 + sin 63°52'41"
