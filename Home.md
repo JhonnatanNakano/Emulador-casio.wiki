@@ -317,27 +317,37 @@ Segue abaixo um modelo de uma calculadora científica.
 
   RF41. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186604/a9a16bac-7071-11e6-872d-c499710d7b30.png) com a seguinte orientação de uso:
 
-    > Normal: 
+    > Normal: Inverte o termo atual (de x passa a ser 1/x).
+
+    > Exemplo: ![](https://cloud.githubusercontent.com/assets/21039110/18189203/af669660-7086-11e6-9d96-688c99ffe396.png) -> [(]3![](https://cloud.githubusercontent.com/assets/21039110/18189218/d9215c88-7086-11e6-80a6-1751bbf556f5.png)[-]4![](https://cloud.githubusercontent.com/assets/21039110/18189218/d9215c88-7086-11e6-80a6-1751bbf556f5.png)[)]![](https://cloud.githubusercontent.com/assets/21039110/18189218/d9215c88-7086-11e6-80a6-1751bbf556f5.png)
 	
-    > SHIFT: 
+    > SHIFT: Faltorial do termo atual
+
+    > 8! -> 8[SHIFT]![](https://cloud.githubusercontent.com/assets/21039110/18189220/e0d7f54a-7086-11e6-83a5-be17b8467da2.png)
 	
   RF42. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186607/b25c104e-7071-11e6-96ea-f49246f8b6e2.png) com a seguinte orientação de uso:
 
-    > Normal: 
+    > Normal: utilizado para exibição como fração mista. Escrita de fração mista
+
+    > Exemplo: 1 ![](http://goo.gl/nHCMT5) 2 ![](http://goo.gl/nHCMT5) 3 -> ![](https://cloud.githubusercontent.com/assets/21039110/18189295/8d96ec0a-7087-11e6-933a-8a6e87e22d2f.png)
 	
-    > SHIFT: 
+    > SHIFT: utilização para conversão entre decimal <-> fração. Fração mista <-> fração imprópria.
+
+    > Exemplo: 2,75 [=] -> [SHIFT][d/c] exibirá 11/4
 	
   RF43. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186614/b651e57a-7071-11e6-90a9-c0bdcccbaee3.png) com a seguinte orientação de uso:
 
-    > Normal: 
+    > Normal: Para uso de números negativos
 	
-    > SHIFT: 
+    > ALPHA: Variável A, pode ser usada para armazenar dados, constantes, resultados e outros valores.
 	
   RF44. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186615/b94b64e0-7071-11e6-9d07-8fdafc095353.png) com a seguinte orientação de uso:
 
-    > Normal: 
+    > Normal: Usando durante a conversão de coordenadas de coordenadas, onde [RCL][E] exibe o valor de x, e o [RCL][F] exibe o valor de y.
 	
-    > SHIFT: 
+    > SHIFT: tecla utilizada para dizer que o dado/constante/resultado atual será armazenado em uma variável (informada logo após o comando)
+
+    > [SHIFT][STO][ALPHA][A] -> diz para armazenar o valor na variável A
 	
   RF45. O sistema deve permitir que o usuário visualize a definição do botão ![](https://cloud.githubusercontent.com/assets/11896084/18186618/beb9c7c8-7071-11e6-826a-5acf01a409ad.png) com a seguinte orientação de uso:
 
